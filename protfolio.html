@@ -1,0 +1,259 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammed Shahid K — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --blue: #3b82f6;
+      --red: #ef4444;
+      --dark: #0b0505;
+      --light: #fff;
+      --gray: #6b7280;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #ededef;
+      color: var(--dark);
+      scroll-behavior: smooth;
+    }
+
+    header {
+      width: 100%;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--light);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 200;
+    }
+
+    header nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 500;
+    }
+    header nav a:hover {
+      color: var(--blue);
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 90px 10%;
+    }
+
+    .hero-text h1 {
+      font-size: 45px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .hero-text h1 span {
+      color: var(--blue);
+    }
+
+    .hero-text p {
+      color: var(--gray);
+      margin: 15px 0;
+      max-width: 400px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: var(--blue);
+      color: var(--light);
+      border-radius: 8px;
+      text-decoration: none;
+      margin-right: 10px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: var(--red);
+    }
+
+    /* Profile Image */
+    .hero-img img {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid var(--blue);
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 10%;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: var(--blue);
+    }
+
+   
+    .skills-grid {
+      display: flex;
+      gap: 20px;
+    }
+    .skill-card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      width: 200px;
+      text-align: center;
+      border-left: 5px solid var(--red);
+    }
+
+    .service-box {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      border-left: 5px solid var(--blue);
+      max-width: 350px;
+    }
+
+    .contact-box {
+      max-width: 450px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    input:focus, textarea:focus {
+      outline: 1px solid var(--blue);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #f0f0f0;
+      margin-top: 40px;
+    }
+
+    
+    @media (max-width: 850px) {
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 40px;
+      }
+      .skills-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2 style="color:var(--blue);">Shahid.</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p>Hey, I'm Mohammed Shahid K 👋</p>
+    <h1><span>Frontend</span> & Backend <br> Developer Intern</h1>
+    <p>Currently working on real-world projects at Bridgeon Solutions.</p>
+
+    <a href="#portfolio" class="btn">View My Portfolio</a>
+    <a href="#contact" class="btn" style="background:var(--red);">Contact Me</a>
+  </div>
+
+  <div class="hero-img">
+    <img src="shahid.jpg" alt="Profile Photo">
+  </div>
+</section>
+
+
+<section id="about">
+  <h2>About Me</h2>
+  <p><strong>Name:</strong> Mohammed Shahid K</p>
+  <p>Currently working on real-world projects as a Frontend & Backend Developer intern at Bridgeon Solutions.</p>
+  <p><strong>Education:</strong> BA English — Rabindranath Tagore University (2024)</p>
+</section>
+
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card"><h3>Python</h3></div>
+    <div class="skill-card"><h3>C</h3></div>
+    <div class="skill-card"><h3>C++</h3></div>
+  </div>
+</section>
+
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="service-box">
+    <h3>C++ Development</h3>
+    <p>Assistance with C++ programming tasks, logic building, debugging, and implementation.</p>
+  </div>
+</section>
+
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <p>Projects Coming Soon...</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="contact-box">
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="4" placeholder="Your Message"></textarea>
+    <a class="btn" style="text-align:center;">Send Message</a>
+  </div>
+
+  <br>
+  <p><b>Email:</b> (shashahidsha9@gmail.com)</p>
+  <p><b>Phone:</b> (9746920535)</p>
+</section>
+
+<footer>
+  © 2025 Mohammed Shahid K — All Rights Reserved.
+</footer>
+
+</body>
+</html>
